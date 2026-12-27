@@ -646,3 +646,26 @@ return {
   "és": L("is", ["is", "it's"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "sortida": { en: "exit, way out", match: ["exit"] },
+  "Marta": { en: "Marta (a name)", match: ["marta"] },
+  "professora": { en: "a teacher (a woman)", match: ["a teacher"] },
+  "música": { en: "music", match: ["music"] },
+  "molta": { en: "a lot of, much", match: [] },
+  "ves": { en: "go! (to a friend)", match: ["go"] },
+  "necessitem": { en: "we need", match: ["we need"] },
+  "ous": { en: "eggs", match: ["eggs"] },
+  "compris": { en: "(don't) buy", match: ["buy"] },
+  "peix": { en: "fish", match: ["fish"] },
+  "amor": { en: "love, my love", match: [] },
+  "pren": { en: "take, have", match: [] },
+  "te": { en: "tea", match: ["tea"] },
+  "dorm": { en: "sleep!; (he, she) sleeps", match: ["sleep"] },
+  "vagis": { en: "(don't) go", match: ["go"] },
+  "Laia": { en: "Laia (a name)", match: ["laia"] },
+  "estava": { en: "(he, she) was", match: ["was"] },
+  "home": { en: "a man", match: ["a man"] },
+  "seva": { en: "your (politely); his, her", match: ["your"] },
+});

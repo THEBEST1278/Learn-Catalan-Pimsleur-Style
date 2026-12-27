@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 773 recorded so far.
+For a woman: these are the forms a woman says. 0 of 806 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -973,3 +973,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `320d1a474a` | retard | rruh-TAHRT | example for d: a delay |  |
 | `623aeb8c53` | hora | AW-ruh | example for h: an hour |  |
 | `833da18887` | vi | bee | name of v (letter) |  |
+
+## Short texts
+
+| File name | Catalan | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `1ea6bf6d87` | obert | oo-BEHRT | Signs in town: Open |  |
+| `6c9493e6fb` | avui tancat | uh-BOOY tuhn-KAHT | Signs in town: Closed today |  |
+| `d7fcbd22b2` | sortida | soor-TEE-duh | Signs in town: Exit |  |
+| `795a103517` | lavabo | luh-BAH-boo | Signs in town: Toilet |  |
+| `d058c2e161` | farmàcia | fuhr-MAH-see-uh | Signs in town: Pharmacy |  |
+| `369683a9cc` | hola! em dic Marta. | AW-luh! uhm deek MAHR-tuh. | Marta introduces herself: Hello! My name is Marta. |  |
+| `e2557f263a` | visc a Barcelona. | beesk uh buhr-suh-LOH-nuh. | Marta introduces herself: I live in Barcelona. |  |
+| `8cbd5c48c9` | tinc trenta anys i soc professora. | teenk TREHN-tuh ahnʸs ee sohk proo-fuh-SOH-ruh. | Marta introduces herself: I'm thirty, and I'm a teacher. |  |
+| `09ac2c2fda` | estic casada i tinc dos fills. | uhs-TEEK kuh-ZAH-duh ee teenk dohs feelys. | Marta introduces herself: I'm married and I have two children. |  |
+| `6304eff729` | m'agrada la música. | muh-GRAH-duh luh MOO-zee-kuh. | Marta introduces herself: I like music. |  |
+| `29959bd8cc` | si us plau, ves al mercat. | see oos plow, behs uhl muhr-KAHT. | A shopping list: Please go to the market. |  |
+| `5b4790404f` | necessitem pa, llet i ous. | nuh-suh-see-TEHM pah, lyeht ee OH-oos. | A shopping list: We need bread, milk and eggs. |  |
+| `cf04ee1fa7` | i un quilo de tomàquets. | ee oon KEE-loo duh too-MAH-kuhts. | A shopping list: And a kilo of tomatoes. |  |
+| `a4f30ad21e` | no compris peix: és massa car. | noh KOHM-prees pehsh: ehs MAH-suh kahr. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `1d4555fdc0` | gràcies! fins aquesta nit. | GRAH-see-uhs! feens uh-KEHS-tuh neet. | A shopping list: Thank you! See you this evening. |  |
+| `6e5e2e91f0` | hola! ara soc a Girona. | AW-luh! AH-ruh sohk uh zhee-ROH-nuh. | A message from Girona: Hi! I'm in Girona now. |  |
+| `8d4cadceb7` | és el primer cop que vinc aquí, i és molt bonic. | ehs uhl pree-MEH kawp kuh beenk uh-KEE, ee ehs mohl boo-NEEK. | A message from Girona: This is my first time here, and it's very beautiful. |  |
+| `adcb1009c2` | ahir vaig anar al museu. | uh-EE bahch uh-NAH uhl moo-ZEHW. | A message from Girona: Yesterday I went to the museum. |  |
+| `989594b298` | el menjar és molt bo, i és barat. | uhl muhn-ZHAH ehs mohl baw, ee ehs buh-RAHT. | A message from Girona: The food is very good, and it's cheap. |  |
+| `de5599025f` | demà plourà, així que em quedo a l'hotel. | duh-MAH plohw-RAH, uh-SHEE kuh uhm KEH-doo uh loo-TEHL. | A message from Girona: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `6717416708` | et trobo a faltar! | uht TRAW-boo uh fuhl-TAH! | A message from Girona: I miss you! |  |
+| `721350e6bb` | hola, amor! com estàs avui? | AW-luh, uh-MOH! kohm uhs-TAHS uh-BOOY? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `11043789a9` | la teva mare diu que tens febre. | luh TEH-buh MAH-ruh deew kuh tehns FEH-bruh. | A message from Grandma: Your mum says you have a fever. |  |
+| `6a436c9d25` | pren te i dorm molt. | prehn teh ee dohrm mohl. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `5ba4539575` | demà no vagis a la feina. | duh-MAH noh BAH-zhees uh luh FAY-nuh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `a2f35b0d3f` | prego per tu. | PREH-goo puhr too. | A message from Grandma: I'm praying for you. |  |
+| `d6068cce1e` | que et milloris! que Déu et beneeixi! | kuh uht mee-LYOH-rees! kuh dehw uht buh-nuh-EH-shee! | A message from Grandma: Get well soon. God bless you! |  |
+| `62ab1041be` | un dia, la Laia va anar al mercat. | oon DEE-uh, luh luh-EE-uh bah uh-NAH uhl muhr-KAHT. | The lost wallet: One day Laia went to the market. |  |
+| `ddfd1b1596` | de sobte va dir: "on és la meva cartera?" | duh SOHP-tuh bah dee: "ohn ehs luh MEH-buh kuhr-TEH-ruh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `371fe02f6f` | estava molt preocupada. | uhs-TAH-buh mohl pruh-oo-koo-PAH-duh. | The lost wallet: She was very worried. |  |
+| `bd94a842c0` | un home va dir: "és la seva cartera?" | oon OH-muh bah dee: "ehs luh SEH-buh kuhr-TEH-ruh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3e28c6d8f0` | "sí! gràcies!", va dir la Laia. | "see! GRAH-see-uhs!", bah dee luh luh-EE-uh. | The lost wallet: “Yes! Thank you!” said Laia. |  |
+| `b616ff2588` | al final estava contenta. "gràcies a Déu!" | uhl fee-NAHL uhs-TAH-buh koon-TEHN-tuh. "GRAH-see-uhs uh dehw!" | The lost wallet: In the end she was happy. “Thank God!” |  |

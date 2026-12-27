@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 773 recorded so far.
+For a man: these are the forms a man says. 0 of 789 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -973,3 +973,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `320d1a474a` | retard | rruh-TAHRT | example for d: a delay |  |
 | `623aeb8c53` | hora | AW-ruh | example for h: an hour |  |
 | `833da18887` | vi | bee | name of v (letter) |  |
+
+## Short texts
+
+| File name | Catalan | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `1ea6bf6d87` | obert | oo-BEHRT | Signs in town: Open |  |
+| `6c9493e6fb` | avui tancat | uh-BOOY tuhn-KAHT | Signs in town: Closed today |  |
+| `d7fcbd22b2` | sortida | soor-TEE-duh | Signs in town: Exit |  |
+| `795a103517` | lavabo | luh-BAH-boo | Signs in town: Toilet |  |
+| `d058c2e161` | farmàcia | fuhr-MAH-see-uh | Signs in town: Pharmacy |  |
+| `16e8748d26` | hola! perdó, faig tard. | AW-luh! puhr-DOH, fahch tahrt. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `c58e6db864` | plou molt. | plohw mohl. | A friend who's late: It's raining a lot. |  |
+| `4218d22b03` | soc a l'autobús. | sohk uh luhw-too-BOOS. | A friend who's late: I'm on the bus. |  |
+| `2a82e37490` | en deu minuts soc al cafè. | uhn dehw mee-NOOTS sohk uhl kuh-FEH. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `b9a18e648d` | tinc molta gana! fins després! | teenk MOHL-tuh GAH-nuh! feens duhs-PREHS! | A friend who's late: I'm very hungry! See you soon! |  |
+| `62ab1041be` | un dia, la Laia va anar al mercat. | oon DEE-uh, luh luh-EE-uh bah uh-NAH uhl muhr-KAHT. | The lost wallet: One day Laia went to the market. |  |
+| `ddfd1b1596` | de sobte va dir: "on és la meva cartera?" | duh SOHP-tuh bah dee: "ohn ehs luh MEH-buh kuhr-TEH-ruh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `371fe02f6f` | estava molt preocupada. | uhs-TAH-buh mohl pruh-oo-koo-PAH-duh. | The lost wallet: She was very worried. |  |
+| `bd94a842c0` | un home va dir: "és la seva cartera?" | oon OH-muh bah dee: "ehs luh SEH-buh kuhr-TEH-ruh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3e28c6d8f0` | "sí! gràcies!", va dir la Laia. | "see! GRAH-see-uhs!", bah dee luh luh-EE-uh. | The lost wallet: “Yes! Thank you!” said Laia. |  |
+| `b616ff2588` | al final estava contenta. "gràcies a Déu!" | uhl fee-NAHL uhs-TAH-buh koon-TEHN-tuh. "GRAH-see-uhs uh dehw!" | The lost wallet: In the end she was happy. “Thank God!” |  |
